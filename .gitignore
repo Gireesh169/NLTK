@@ -1,0 +1,4 @@
+.venv/
+nltk resources/
+.ipynb_checkpoints/
+x
